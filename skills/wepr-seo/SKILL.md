@@ -35,6 +35,7 @@ Operate one unified SEO workflow from rapid single-page diagnosis through site s
 - Evidence and coverage: `references/evidence-policy.md`, `references/execution-sampling.md`
 - Mutable rules: `references/knowledge-freshness.md`, `data/seo-source-registry.json`
 - Machine-readable audits: `references/audit-contract.md`, `schemas/seo-audit.schema.json`
+- Multi-page automated checks, rendered diagnostics and release comparison: `references/automated-engine.md` (Chinese operating guide; optional pinned local CLI).
 
 ## Define scope before checks
 
@@ -73,6 +74,8 @@ Add Open Graph, Twitter Card, Lighthouse categories, lab metrics, field-data ava
 Save to `reports/<hostname>-<slug>-full-audit.html` using `assets/report-template.html`.
 
 ## Run site strategy or diagnosis
+
+For automated crawling, rendered-page diagnostics or before/after rule comparisons, use the optional engine workflow in `references/automated-engine.md`. It supplements rather than replaces the Python page checks, human review and evidence contract. Keep the installed CLI version and measurement options with every result; a tool score is not a search-engine ranking score.
 
 Evaluate in dependency order:
 

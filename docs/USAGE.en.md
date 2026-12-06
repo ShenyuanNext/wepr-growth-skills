@@ -1,5 +1,7 @@
 # WEPR Growth Skills Usage Guide
 
+The optional automated engine in `$wepr-seo` adds crawling, rendering diagnostics, mobile parity and release comparisons without creating a duplicate skill. Install the pinned dependency and check the environment using the [operating guide](../skills/wepr-seo/references/automated-engine.md). The runner disables background update checks and does not register MCP or launch services. Unmeasured checks are not passes, and tool scores are not ranking, field-performance or legal-compliance conclusions.
+
 ## 1. What this collection does
 
 This repository is a set of composable execution workflows, not a library of marketing slogans. Each skill owns a decision domain and is designed to move from objective and evidence to actions, owners, validation, and risk boundaries.

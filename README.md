@@ -10,6 +10,10 @@ WEPR 开放式、证据驱动的增长 Agent Skills 系统，覆盖商业诊断�
 
 New: the WEPR GEO citation research workbench provides a local research reader, source-selection and content-absorption methods, Chinese Web/App comparison guidance, and client experiment design. Explore [WEPR services](https://www.scwepr.com/).
 
+2026-12-06 更新：`wepr-seo` 已整合自动化审计引擎的操作流程，补充批量抓取、渲染诊断、移动端差异检查和上线前后回归比较，保留原有单页脚本及策略能力，不新增重复技能。提供中文操作指南和关闭后台更新检查的本地命令入口；引擎需另行安装，具体测量覆盖以运行结果为准。
+
+2026-12-06 update: `wepr-seo` now includes an optional automated audit workflow for crawling, rendering diagnostics, mobile parity and release comparisons. Existing page scripts and strategy workflows remain available, with no duplicate skill added. The local runner disables background update checks; the engine is installed separately and measurement coverage must be verified per run.
+
 ---
 
 ## 中文说明
