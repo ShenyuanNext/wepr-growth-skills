@@ -63,3 +63,7 @@ description: 规划、创建、重构、审校和交付客户方案、传播提�
 - 营销、公关和品牌策略：`$wepr-marketing`、`$pr-strategy-workbench`、`$analyze-brand-strategy`
 - 文案和中文终稿：`$create-marketing-content`、`$wepr-editorial-quality`、`$wepr-human-writing`
 - Bento HTML 制作：`$wepr-slides`
+
+## 交付前复核
+
+新项目尚未确定视觉方向时，用同一组真实素材试排不同方向，比较信息密度、视线顺序与品牌辨识度。已有模板或仅校对时直接沿用。先验证最密集的一页和最长标题，再批量套版；导出后逐页核对截图、图例、脚注、裁切和可编辑性。

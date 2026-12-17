@@ -72,3 +72,9 @@ description: 将已有 SEO 文章、公众号文章、官网内容、白皮书�
 - 页面发布版 HTML 建议。
 - 发布与追踪建议。
 - Word、PDF、HTML、Markdown 四格式报告。
+
+## 内容检查与交接
+
+原文快速体检用 scripts/check_article_friendly.py；改写前后用 scripts/audit_article_geo.py --before original.md --after revised.md --output delta.json。按问题逐条定位证据、删改理由和待核实项。若分数提高但事实被改写、限定条件丢失或新增无来源数字，退回修订。原文、修改稿、差异报告分开交付。
+
+从技能目录使用 Python 3.12 执行，参数以脚本 --help 为准。渲染前检查 Markdown、BeautifulSoup、python-docx、ReportLab、WeasyPrint 原生库和 Pandoc 等实际依赖。缺少依赖时保留可用结果，逐项标明未生成或未验证的格式。新增验收样例见 evals/geo-expected_artifacts.json。

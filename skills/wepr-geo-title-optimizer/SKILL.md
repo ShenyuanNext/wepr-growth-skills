@@ -125,3 +125,9 @@ Before returning files, perform self-review and repair:
 - Confirm neutral titles follow brand isolation.
 - Confirm banned or unsupported authority terms are absent.
 - Confirm output language is Simplified Chinese when the user asks for domestic AI platform examples.
+
+## 内容检查与交接
+
+检查中文与英文标题、H1、首段和摘要是否回答同一个问题。按页面意图复核重复标题与关键词竞争；长度和评分仅用于编辑筛选。将 title-packages.json 中的标题、摘要与必需证据交给下游作者，复核 quality-report.json 的重复、截断和合规提示。
+
+从技能目录使用 Python 3.12 执行，参数以脚本 --help 为准。渲染前检查 Markdown、BeautifulSoup、python-docx、ReportLab、WeasyPrint 原生库和 Pandoc 等实际依赖。缺少依赖时保留可用结果，逐项标明未生成或未验证的格式。新增验收样例见 evals/geo-expected_artifacts.json。

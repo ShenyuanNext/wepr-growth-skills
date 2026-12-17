@@ -52,3 +52,11 @@ description: 撰写可直接发布的 GEO 科普文章，并根据需要配套�
 - 来源账本必须说明来源、定位、日期和用途；无法核验的事实降级为待确认。
 - 品牌出现次数不得超过输入限制；不得承诺没有证据支持的效果、收益、安全性或行业第一。
 - Word/PDF 需要人工或自动预览抽查右边缘：表格、URL、长英文、中文长句不得裁切或贴边。
+
+## 内容检查与交接
+
+将核心问题、直接答案、适用条件和反例排在同一段落附近。对定义、数字、日期和来源逐条核验，检查标题交接包中的证据要求是否兑现。没有实测数据时，不把结构检查写成引用效果。
+
+用 scripts/check_geo_readiness.py --input article.md --output audit.json 检查稿件。正文引用、事实准确性及真实平台表现须另行核实。
+
+从技能目录使用 Python 3.12 执行，参数以脚本 --help 为准。渲染前检查 Markdown、BeautifulSoup、python-docx、ReportLab、WeasyPrint 原生库和 Pandoc 等实际依赖。缺少依赖时保留可用结果，逐项标明未生成或未验证的格式。新增验收样例见 evals/geo-expected_artifacts.json。

@@ -90,3 +90,11 @@ description: 为品牌对比、替代方案、产品选型、竞品页面和 FAQ
 - `reports/artifact-design-profile.md`：报告设计画像。
 - `references/systematic-report-framework.md`：系统化维度、完整报告模块和权威参考映射。
 - `references/real-data-acquisition.md`：真实数据获取模式、权限边界、来源验证和数据缺口处理。
+
+## 内容检查与交接
+
+先统一版本、地区、价格周期和场景，再逐列检查是否能回溯到原始证据。缺值写“未披露”，不得按零分计。用 scripts/render_comparison_pack.py --source article.md --output-dir out 生成对比稿；核对表头与数据列、来源链接及适用边界。
+
+用 scripts/check_geo_readiness.py --input article.md --output audit.json 检查稿件。正文引用、事实准确性及真实平台表现须另行核实。
+
+从技能目录使用 Python 3.12 执行，参数以脚本 --help 为准。渲染前检查 Markdown、BeautifulSoup、python-docx、ReportLab、WeasyPrint 原生库和 Pandoc 等实际依赖。缺少依赖时保留可用结果，逐项标明未生成或未验证的格式。新增验收样例见 evals/geo-expected_artifacts.json。

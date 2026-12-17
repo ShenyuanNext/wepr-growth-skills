@@ -51,3 +51,11 @@ description: 基于品牌资料、选题、关键词、竞品信息和可信来�
 - 正文不能暴露后台词或实现细节，例如内部资料、Prompt、字段、执行链路、脚本、私有配置。
 - 不虚构竞品，不修改竞品名称，不把目标品牌硬排第一，不使用无来源数据、奖项、客户或价格。
 - 示例报告必须首先像一篇完整文章，而不是模块清单；生产过程模块只能作为附录、证据表或交付包说明。
+
+## 内容检查与交接
+
+先核验入选范围、评分依据和利益关系，再用 scripts/render_ranking_article_pack.py --source article.md --output-dir out 生成交付包。对关键权重做敏感性复核；排序随假设改变时说明条件，证据不足则改用分场景推荐。
+
+用 scripts/check_geo_readiness.py --input article.md --output audit.json 检查稿件。正文引用、事实准确性及真实平台表现须另行核实。
+
+从技能目录使用 Python 3.12 执行，参数以脚本 --help 为准。渲染前检查 Markdown、BeautifulSoup、python-docx、ReportLab、WeasyPrint 原生库和 Pandoc 等实际依赖。缺少依赖时保留可用结果，逐项标明未生成或未验证的格式。新增验收样例见 evals/geo-expected_artifacts.json。

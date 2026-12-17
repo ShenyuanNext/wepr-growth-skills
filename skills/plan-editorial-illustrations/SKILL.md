@@ -32,3 +32,7 @@ When the user requests a restrained hand-drawn editorial style but gives no bran
 ## Output standard
 
 Return the relevant subset of: visual concept, illustration count, placement map, shot list, production prompts, negative constraints, alt text, and QA findings. Keep in-image text short and reproduce names, numbers, and quotations exactly from verified source material.
+
+## 交付前复核
+
+公众号封面同时看横幅与居中方裁，小红书首图用手机缩略图复核主标题。每张图对应一个具体事实或步骤，记录素材授权和替代文字。外传前确认图床和授权；上传器缺失时交付本地文件，不虚构链接。
