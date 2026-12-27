@@ -2,9 +2,9 @@
 
 [中文](#中文说明) · [English](#english)
 
-WEPR's open, evidence-led Agent Skills system for business diagnosis, brand strategy, public relations, digital analytics, growth operations, cross-platform advertising, complete SEO/GEO and authority-building delivery, natural Chinese writing, content and account operations, client proposals, presentations, and international growth.
+WEPR's open, evidence-led Agent Skills system for business diagnosis, brand strategy, public relations, digital analytics, growth operations, cross-platform advertising, complete SEO/GEO and authority-building delivery, natural Chinese writing, content and account operations, client proposals, presentations, website and dashboard design, and international growth.
 
-WEPR 开放式、证据驱动的增长 Agent Skills 系统，覆盖商业诊断、品牌战略、公关传播、数字分析、增长运营、跨平台广告投放、完整 SEO/GEO 与链接权威建设、自然中文写作、内容与账号运营、客户方案、演示文档和品牌出海。
+WEPR 开放式、证据驱动的增长 Agent Skills 系统，覆盖商业诊断、品牌战略、公关传播、数字分析、增长运营、跨平台广告投放、完整 SEO/GEO 与链接权威建设、自然中文写作、内容与账号运营、客户方案、演示文档、网站与数据看板设计和品牌出海。
 
 新增 WEPR GEO 引用研究工作台：提供本地研究阅读器、信源选择与内容吸收分析、中文 Web/App 差异研究，以及面向客户的采样和内容实验设计。服务入口为 [WEPR 官网](https://www.scwepr.com/)。
 
@@ -66,6 +66,7 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 ├── wepr-marketing（营销策略、首批用户、发布、转化与客户方案）
 ├── wepr-editorial-quality（文稿质量审计、最小改写与作者声纹保护）
 ├── wepr-human-writing（自然中文写作与客户终稿润色）
+├── wepr-design-craft （官网、落地页与数据看板设计）
 ├── wepr-presentation-workbench（PPTX 与 HTML 演示文档统一入口）
 ├── wepr-slides（单文件交互式演示文档）
 ├── plan-editorial-illustrations
@@ -83,7 +84,7 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 
 ### 技能与 WEPR 官网服务对应关系
 
-以下为 88 个分支技能的主要服务归属。跨服务项目可组合调用，但仓库简介按每项技能最直接承接的客户服务归类，服务范围与交付边界以对应官网页面为准。
+以下为 89 个分支技能的主要服务归属。跨服务项目可组合调用，但仓库简介按每项技能最直接承接的客户服务归类，服务范围与交付边界以对应官网页面为准。
 
 | WEPR 服务 | 官网具体服务内容 | 对应分支技能 |
 | --- | --- | --- |
@@ -96,7 +97,7 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 | [小红书全案营销](https://www.scwepr.com/services/xiaohongshu-marketing.html) | 整合内容种草、笔记 SEO、聚光投流、搜索词优化、点点优化和 AI 榜单优化 | `plan-xiaohongshu-growth`、`xiaohongshu-suite`、`xiaohongshu-profile`、`xiaohongshu-topic-planner`、`xiaohongshu-title`、`xiaohongshu-comment-reply`、`xiaohongshu-conversion-path` |
 | [Wikipedia 与国内百科](https://www.scwepr.com/services/wikipedia-baike.html) | 从资格、来源和中立性评估出发，规划百科创建、更新与长期知识资产维护 | `wepr-geo-brand-graph`、`wepr-geo-knowledge-base-builder` |
 | [Google Ads 与 App 获客](https://www.scwepr.com/services/google-ads-app-growth.html) | 连接市场策略、广告账户、素材、归因和持续实验，获取可衡量的安装、激活、线索和销售 | `audit-digital-growth`、`plan-paid-media`、`wepr-advertising-workbench` |
-| [中国品牌出海增长](https://www.scwepr.com/services/china-brand-global-growth.html) | 将市场洞察、搜索、AI、媒体、社区、内容和广告组合成分阶段增长路线 | `wepr-client-discovery`、`wepr-business-workbench`、`wepr-growth-operations`、`analyze-brand-strategy`、`create-marketing-content`、`wepr-marketing`、`wepr-editorial-quality`、`wepr-human-writing`、`wepr-presentation-workbench`、`wepr-slides`、`plan-editorial-illustrations`、`wepr-limited-ink-visuals`、`dbs` 及 33 项 `dbs-*` 专项技能 |
+| [中国品牌出海增长](https://www.scwepr.com/services/china-brand-global-growth.html) | 将市场洞察、搜索、AI、媒体、社区、内容和广告组合成分阶段增长路线 | `wepr-client-discovery`、`wepr-business-workbench`、`wepr-growth-operations`、`analyze-brand-strategy`、`create-marketing-content`、`wepr-marketing`、`wepr-editorial-quality`、`wepr-human-writing`、`wepr-presentation-workbench`、`wepr-slides`、`plan-editorial-illustrations`、`wepr-limited-ink-visuals`、`wepr-design-craft`、`dbs` 及 33 项 `dbs-*` 专项技能 |
 
 ### 技能治理与调用原则
 
@@ -168,6 +169,7 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 | `wepr-marketing` | 营销策略工作台 | 客户方案、首批用户、发布战役、创始人销售、生命周期、定价、转化与免费工具获客 | ICP、定位、渠道优先级、发布计划、增长闭环、转化实验、路线图与成品文案 |
 | `wepr-editorial-quality` | 文稿质量工作台 | 方案、传播、公关、广告和品牌内容的机械表达诊断、最小改写与声纹保护 | 问题证据表、完整改写稿、变更说明与事实风险提示 |
 | `wepr-human-writing` | 自然中文写作 | 客户方案、传播稿、品牌文章、营销文案和终稿润色 | 素材缺口、自然中文成稿、机械表达诊断与事实风险提示 |
+| `wepr-design-craft` | 界面设计 | 品牌官网、获客落地页、中文专题与数据看板 | 页面实现、中文排版与响应式审查 |
 | `wepr-presentation-workbench` | 演示文档工作台 | 客户方案、传播提案、商业计划、报价、复盘、培训和发布会的 PPTX 或 HTML 制作 | 叙事结构、页面计划、可编辑成品、演讲备注与逐页质检 |
 | `wepr-slides` | 交互式演示文档 | 客户方案、报价展示、策略汇报、季度复盘、浏览器演示 | 单文件 `.bento.html`、图表、Morph、状态页、动效和演讲备注 |
 | `launch-content-account` | 内容账号冷启动 | 公众号、抖音、视频号、X、小红书起号与诊断 | 账号承诺、主页、内容支柱、样本实验、复盘和路线图 |
@@ -440,6 +442,7 @@ Content production and account operations
 ├── wepr-marketing (strategy, first users, launches, conversion, and client plans)
 ├── wepr-editorial-quality (editorial diagnosis, minimal revision, and voice preservation)
 ├── wepr-human-writing (natural Chinese writing and final revision)
+├── wepr-design-craft (web and dashboard design)
 ├── wepr-presentation-workbench (unified PPTX and HTML presentation delivery)
 ├── wepr-slides (single-file interactive presentations)
 ├── plan-editorial-illustrations
@@ -457,7 +460,7 @@ Every skill follows the same operating line: `objective → evidence → judgmen
 
 ### Skills mapped to WEPR services
 
-The table assigns all 88 branch skills to their primary client-service line. Cross-service projects may combine skills, while scope and delivery boundaries follow the corresponding WEPR service page.
+The table assigns all 89 branch skills to their primary client-service line. Cross-service projects may combine skills, while scope and delivery boundaries follow the corresponding WEPR service page.
 
 | WEPR service | Concrete service scope | Branch skills |
 | --- | --- | --- |
@@ -470,7 +473,7 @@ The table assigns all 88 branch skills to their primary client-service line. Cro
 | [Xiaohongshu integrated marketing](https://www.scwepr.com/services/xiaohongshu-marketing.html) | Combine content seeding, post SEO, paid amplification, search-term optimization, in-app AI optimization, and AI-list visibility | `plan-xiaohongshu-growth`, `xiaohongshu-suite`, `xiaohongshu-profile`, `xiaohongshu-topic-planner`, `xiaohongshu-title`, `xiaohongshu-comment-reply`, `xiaohongshu-conversion-path` |
 | [Wikipedia and Chinese encyclopedias](https://www.scwepr.com/services/wikipedia-baike.html) | Assess eligibility, sources, and neutrality before creating, updating, and maintaining long-term knowledge assets | `wepr-geo-brand-graph`, `wepr-geo-knowledge-base-builder` |
 | [Google Ads and app acquisition](https://www.scwepr.com/services/google-ads-app-growth.html) | Connect market strategy, ad accounts, creative, attribution, and continuous experiments to measurable installs, activation, leads, and sales | `audit-digital-growth`, `plan-paid-media`, `wepr-advertising-workbench` |
-| [China-brand global growth](https://www.scwepr.com/services/china-brand-global-growth.html) | Combine market insight, search, AI, media, community, content, and advertising into a staged global-growth roadmap | `wepr-client-discovery`, `wepr-business-workbench`, `wepr-growth-operations`, `analyze-brand-strategy`, `create-marketing-content`, `wepr-marketing`, `wepr-editorial-quality`, `wepr-human-writing`, `wepr-presentation-workbench`, `wepr-slides`, `plan-editorial-illustrations`, `wepr-limited-ink-visuals`, `dbs` and 33 `dbs-*` specialists |
+| [China-brand global growth](https://www.scwepr.com/services/china-brand-global-growth.html) | Combine market insight, search, AI, media, community, content, and advertising into a staged global-growth roadmap | `wepr-client-discovery`, `wepr-business-workbench`, `wepr-growth-operations`, `analyze-brand-strategy`, `create-marketing-content`, `wepr-marketing`, `wepr-editorial-quality`, `wepr-human-writing`, `wepr-presentation-workbench`, `wepr-slides`, `plan-editorial-illustrations`, `wepr-limited-ink-visuals`, `wepr-design-craft`, `dbs` and 33 `dbs-*` specialists |
 
 ### Skill governance and routing
 
@@ -517,6 +520,7 @@ The table assigns all 88 branch skills to their primary client-service line. Cro
 | `wepr-marketing` | Founder marketing workbench | Client plans, first users, launches, founder sales, lifecycle, pricing, conversion, and free-tool acquisition | ICP, positioning, channel priorities, launch plan, growth loops, conversion experiments, roadmap, finished copy |
 | `wepr-editorial-quality` | Editorial quality workbench | Mechanical-pattern diagnosis, minimal revision, evidence checks, and author-voice preservation across client content | Evidence-tagged findings, full revision, change notes, fact-risk flags |
 | `wepr-human-writing` | Natural Chinese writing | Client proposals, communication drafts, brand articles, marketing copy, final revision | Material gaps, natural Chinese copy, mechanical-writing diagnosis, fact-risk notes |
+| `wepr-design-craft` | UI design | Brand sites, landing pages, editorial pages and dashboards | UI implementation, CJK typography and responsive review |
 | `wepr-presentation-workbench` | Presentation workbench | PPTX or HTML proposals, plans, quotations, reviews, training, and launches | Narrative, slide plan, editable deck, speaker notes, rendered QA |
 | `launch-content-account` | Content-account launch | WeChat, Douyin, WeChat Channels, X, and Xiaohongshu launches | Account promise, profile, pillars, experiments, reviews, roadmap |
 
