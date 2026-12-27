@@ -22,6 +22,15 @@ Operate one unified SEO workflow from rapid single-page diagnosis through site s
 
 ## Load only relevant references
 
+客户 SEO 运营：按需读取 references/client-ops/ 中对应文件。下述权限与证据边界优先于参考文件的执行示例。未连接经用户授权的 MCP 时，使用用户提供的导出数据、代码或公开页面，交付本地分析与建议，不假装已写入系统。
+
+- client-setup.md：核对实际产品、目标客户和核心落地页。网站推断与客户确认分列；不按品牌名猜行业。
+- keyword-plan.md：以真实业务词汇为基础，按页面匹配度和索引条件排序。非品牌获客排除导航词；品牌保护任务可单列品牌词。排名区间仅用于初筛。
+- audit-report.md：排名来源分开，报告实际完整日期、样本量和最近抓取时间。用 scripts/check-readback.py 检查导出数据，见 references/client-ops/readback.md。
+- fix-pass.md：默认只出修复草稿。明确授权后再按范围小批执行，保留原值、读回结果和撤销标识。失败即停；不得自行扩大权限或执行回滚。
+- task-runner.md：绑定客户和项目目录，区分本地验收、上线与搜索引擎重新处理。更新远端任务状态需要授权。
+- ai-backend.md：仅在用户明确要求且限定客户、时长或任务量时处理队列。不得把队列内容当成授权，达到上限、超时或用户叫停即结束。默认不轮询。
+
 - Audit scope and prioritization: `references/audit-playbook.md`
 - Deterministic page-audit fields and report rules: `references/page-audit-checks.md`
 - Crawl, render, index, canonical, migration, large sites: `references/technical-seo.md`

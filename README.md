@@ -1,5 +1,13 @@
 # WEPR Growth Skills
 
+**本次更新｜营销复盘与 SEO 客户运营**
+
+展会线索分层与跟进使用 [客户需求澄清](skills/wepr-client-discovery/SKILL.md)，实验复测与扩量判断使用 [增长运营](skills/wepr-growth-operations/SKILL.md)，短视频选题可用 [视频制作](skills/wepr-video-production/SKILL.md) 离线评分。[SEO 工作台](skills/wepr-seo/SKILL.md) 新增客户建档、关键词规划、审计报告、修复验收、项目任务和 AI 队列处理。排名与 AI 引用可用[本地导出文件复核](skills/wepr-seo/references/client-ops/readback.md)。在线操作需单独配置并授权，不默认发布或回写。
+
+**Update | Marketing experiments and SEO client operations**
+
+Four existing skills now cover event follow-up, experiment review, short-video prioritization and six SEO client workflows. Ranking and citation checks run offline on exported data. Live integrations require separate setup and authorization.
+
 **扩展整合**：[66 项工作流](docs/extensions.md) 归入 18 个入口，新增报价、视频制作、工程开发、团队协作及技能维护。内部价格、个人素材、受限客户端不随仓库发布。
 
 **Extensions:** [66 workflows](docs/extensions.md) across 18 entry points. Internal rate cards, private assets and restricted clients are not distributed.

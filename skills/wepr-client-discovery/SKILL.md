@@ -9,6 +9,10 @@ description: 通过结构化访谈、异步问卷、决策树和交接简报澄�
 
 ## 路由
 
+展会或线下培训获客：会前评估受众重合、接触机会、差旅与时间成本，列出参会和不参会的替代方案。会后只用获准使用的记录，区分明确约定跟进、有过交流、仅在名单出现三组；到场、举手和合照均不能证明采购意愿。逐条记录公司、可核实需求、对话原意、待确认项、联系许可、下一步与负责人。身份不明先核对，不推断私人联系方式。
+
+交付时按承诺日期排序，草稿先兑现约定资料，再问一个具体业务问题。名单研究不等于发送授权。以实际有效对话为分母复盘预约率，同时单列到会数、商机、成本与拒绝联系记录；样本不足不扩量。
+
 - 实时访谈或启动会：读取 [references/interview.md](references/interview.md)。
 - 需要客户、销售、产品或法务异步补充信息：读取 [references/questionnaire.md](references/questionnaire.md)。
 - 把现有对话、会议纪要或资料整理为 brief：读取 [references/brief-and-handoff.md](references/brief-and-handoff.md)。
