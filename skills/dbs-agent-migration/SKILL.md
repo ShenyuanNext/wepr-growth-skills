@@ -231,7 +231,7 @@ Grok Build（Grok TUI）对 bridge 有明确要求：
 命名规则：
 
 1. 每个 Skill 只保留 1 个可调用名。
-2. 可调用名使用小写英文 kebab-case；dbskill 正式 Skill 使用 `dbs-` 前缀，例如 `dbs-good-question`。
+2. 可调用名使用小写英文 kebab-case；WEPR 商业诊断 正式 Skill 使用 `dbs-` 前缀，例如 `dbs-good-question`。
 3. 目录名、frontmatter 的 `name`、bridge 目录名和文档中的斜杠调用必须完全一致。
 4. 中文名称只可作为说明标题和自然语言意图，不能作为 `/` 调用别名。
 5. Codex 的 `agents/openai.yaml` 中，`interface.display_name` 必须与英文标准名完全一致，不能添加 `DBS｜`、中文功能名或其他展示前缀。

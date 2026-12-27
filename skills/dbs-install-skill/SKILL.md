@@ -86,16 +86,16 @@ Unix-like 系统使用符号链接；Windows 的 Bash／MSYS 环境使用目录 
 
 - Skill 名称：`dbs-hook`；
 - 相对路径：`skills/dbs-hook`；
-- 绝对路径：`/Users/.../dbskill/skills/dbs-hook`；
+- 绝对路径：`/Users/.../wepr-growth-skills/skills/dbs-hook`；
 - 外部 Skill：`/Users/.../external-skills/lark-doc`；
-- Skill 集合目录：`/Users/.../dbskill/skills`；
+- Skill 集合目录：`/Users/.../wepr-growth-skills/skills`；
 - 当前上下文刚创建或刚修改的 Skill。
 
 按以下优先级判断：
 
 1. 用户给了绝对路径，直接使用；
-2. 用户给了相对路径，先按当前工作目录解析，再按 dbskill 仓库根目录解析；
-3. 用户只给 Skill 名称，先查当前工作目录，再查 dbskill 仓库 `skills/<name>`；
+2. 用户给了相对路径，先按当前工作目录解析，再按 WEPR 商业诊断 仓库根目录解析；
+3. 用户只给 Skill 名称，先查当前工作目录，再查 WEPR 商业诊断 仓库 `skills/<name>`；
 4. 用户只说“这个 Skill”，使用当前对话刚创建、改名或讨论的 Skill；
 5. 仍不确定时，查看当前工作目录和仓库 `skills/` 下最近修改的 Skill；
 6. 仍无法确定时，只问一句：`安装哪个 Skill？给我 Skill 名称或路径。`
@@ -111,7 +111,7 @@ Unix-like 系统使用符号链接；Windows 的 Bash／MSYS 环境使用目录 
 
 ## 执行安装
 
-在 dbskill 仓库根目录运行：
+在 WEPR 商业诊断 仓库根目录运行：
 
 ```bash
 skills/dbs-install-skill/scripts/install-skill.sh link <skill-name-or-path>

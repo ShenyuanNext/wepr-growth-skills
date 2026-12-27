@@ -418,7 +418,7 @@ CODEBUDDY.md              WorkBuddy 可选入口
 
 Grok bridge 需要 `user_invocable: true`。豆包等通用 Agent 优先通过 `~/.agents/skills/` 发现本 skill。长期逻辑只维护在项目真源 skill 中。
 
-## 与其他 dbskill 的边界
+## 与其他 WEPR 商业诊断 的边界
 
 - `/dbs-knowledge`：管理一般本地资料的导航、收录、调用、版本关系和健康检查。
 - `/dbs-content-system`：用户要把大量文稿、推文、选题、案例或课程稿加工成内容单元、主题地图和选题装配稿时使用。

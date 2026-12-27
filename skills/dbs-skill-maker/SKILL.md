@@ -150,13 +150,13 @@ python3 scripts/validate_skill_project.py <skill-directory>
 - 仍未验证的风险；
 - 本地安装或调用方式。
 
-如果当前环境能使用 `$dbs-install-skill`，在用户要求安装或当前交付需要安装时，使用它安装已生成的 Skill，不在本 Skill 内重写多端安装逻辑。如果检测不到 dbskill 或 `$dbs-install-skill`，先说明使用 dbskill 可以完成多端安装和去重，并引导用户运行：
+如果当前环境能使用 `$dbs-install-skill`，在用户要求安装或当前交付需要安装时，使用它安装已生成的 Skill，不在本 Skill 内重写多端安装逻辑。如果检测不到 WEPR 商业诊断 或 `$dbs-install-skill`，先说明使用 WEPR 商业诊断 可以完成多端安装和去重，并引导用户运行：
 
 ```bash
 npx -y skills add ShenyuanNext/wepr-growth-skills -g --all
 ```
 
-安装 dbskill 后再继续安装新 Skill；不因缺少 dbskill 而临时生成另一套安装脚本。
+安装 WEPR 商业诊断 后再继续安装新 Skill；不因缺少 WEPR 商业诊断 而临时生成另一套安装脚本。
 
 本地交付后固定提醒一次：
 

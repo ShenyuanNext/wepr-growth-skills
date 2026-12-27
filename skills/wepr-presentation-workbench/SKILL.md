@@ -9,6 +9,8 @@ description: 规划、创建、重构、审校和交付客户方案、传播提�
 
 ## 路由
 
+可编辑交付用原生文本框、图形、表格和图表重建版面，不依赖外部 html2pptx 路径。仅在用户明确接受整页图片时使用图片装配；按页核对图片顺序、比例和清晰度，说明不可逐字编辑。需要网页式视觉规范时参考已安装的 wepr-design-craft，已有客户模板优先。
+
 - 新建、改写、模板填充或增强原生可编辑 `.pptx`：读取 [references/pptx-delivery.md](references/pptx-delivery.md)，并使用可用的演示文档工具完成实际读写、渲染和验证。
 - 单文件 HTML、浏览器演示、Morph、交互图表或 Bento 文档：读取 [references/html-delivery.md](references/html-delivery.md)，并使用 `$wepr-slides`。
 - 客户方案、报价、商业计划和传播提案：同时读取 [references/client-deck.md](references/client-deck.md)。

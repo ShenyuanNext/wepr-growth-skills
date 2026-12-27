@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+base=$(CDPATH='' cd "$(dirname "$0")/.." && pwd)
+envdir="$base/.venv"
+export PATH="$envdir/bin:$PATH"
+if [ -d "$envdir/native/lib" ]; then
+    export DYLD_FALLBACK_LIBRARY_PATH="$envdir/native/lib${DYLD_FALLBACK_LIBRARY_PATH:+:$DYLD_FALLBACK_LIBRARY_PATH}"
+fi
+exec "$envdir/bin/python" "$@"

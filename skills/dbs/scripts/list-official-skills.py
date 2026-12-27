@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""列出当前版本登记且已经安装的正式 dbskill Skill。"""
+"""列出当前版本登记且已经安装的正式 WEPR 商业诊断 Skill。"""
 
 from __future__ import annotations
 

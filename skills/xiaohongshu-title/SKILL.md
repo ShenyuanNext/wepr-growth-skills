@@ -7,6 +7,10 @@ description: 生成、诊断、筛选和改写小红书笔记标题及封面短�
 
 Create a truthful reason to open the post. Build titles from the user's actual scene, tension, decision, method, evidence, and search language—not from fabricated stories or formula stacking.
 
+## 中文标题探索（兼容旧称 xhs-title）
+
+只在需要多个方向时展开。按读者、使用场景、具体收益、痛点、常见误解、相关热点、同条件对比、待解问题八个角度筛选。每个候选只保留一个主要角度，标注正文能兑现的证据；没有关联不追热点，没有对照条件不下优劣结论。再按真实感受调节情绪强度，用具体动作替代夸大形容词。封面补充标题没说完的约束，不重复全文。用户只要一个标题时直接给最合适的版本。
+
 ## Mode selection
 
 - **Direct mode:** The user asks for a specific number of titles. Return that number and follow all length or tone constraints.

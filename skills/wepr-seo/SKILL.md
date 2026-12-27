@@ -32,6 +32,7 @@ Operate one unified SEO workflow from rapid single-page diagnosis through site s
 - Image and video search: `references/vertical-search.md`
 - Google, Bing, IndexNow, OpenAI, Perplexity: `references/engine-matrix.md`
 - Generative search: `references/ai-search.md`
+- For conversational query research, image-led discovery, local availability, shopping comparisons or decision tools, use [任务式搜索与页面验收](references/search-tasks.md). Separate observed queries from simulations and map each constraint to evidence and a next action.
 - Evidence and coverage: `references/evidence-policy.md`, `references/execution-sampling.md`
 - Mutable rules: `references/knowledge-freshness.md`, `data/seo-source-registry.json`
 - Machine-readable audits: `references/audit-contract.md`, `schemas/seo-audit.schema.json`

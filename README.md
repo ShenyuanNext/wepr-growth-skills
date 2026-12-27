@@ -1,5 +1,9 @@
 # WEPR Growth Skills
 
+**使用入口**：GEO 项目用 `wepr-geo-suite`，演示交付用 `wepr-presentation-workbench`，页面设计用 `wepr-design-craft`，小红书标题用 `xiaohongshu-title`。业务诊断先用 `wepr-business-workbench`，按需调用 `dbs` 专项。中文改写用 `wepr-human-writing`，交付前审校用 `wepr-editorial-quality`。
+
+**Getting started:** Use `wepr-geo-suite` for GEO projects, `wepr-presentation-workbench` for decks, `wepr-design-craft` for UI, and `xiaohongshu-title` for title variants. Existing specialist commands remain supported. [Runtime checks / 运行环境与验收](docs/runtime.md).
+
 [中文](#中文说明) · [English](#english)
 
 WEPR's open, evidence-led Agent Skills system for business diagnosis, brand strategy, public relations, digital analytics, growth operations, cross-platform advertising, complete SEO/GEO and authority-building delivery, natural Chinese writing, content and account operations, client proposals, presentations, website and dashboard design, and international growth.
@@ -84,7 +88,9 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 
 ### 技能与 WEPR 官网服务对应关系
 
-以下为 89 个分支技能的主要服务归属。跨服务项目可组合调用，但仓库简介按每项技能最直接承接的客户服务归类，服务范围与交付边界以对应官网页面为准。
+以下为 90 个分支技能的主要服务归属。跨服务项目可组合调用，但仓库简介按每项技能最直接承接的客户服务归类，服务范围与交付边界以对应官网页面为准。
+
+其中 [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md) 为跨服务培训工具，不单独对应对外服务。示例：“用 $wepr-socratic-tutor 陪我练习 GEO 客户答辩，每次只问一道题。”
 
 | WEPR 服务 | 官网具体服务内容 | 对应分支技能 |
 | --- | --- | --- |
@@ -460,7 +466,9 @@ Every skill follows the same operating line: `objective → evidence → judgmen
 
 ### Skills mapped to WEPR services
 
-The table assigns all 89 branch skills to their primary client-service line. Cross-service projects may combine skills, while scope and delivery boundaries follow the corresponding WEPR service page.
+The table assigns 89 client-facing skills to their primary client-service line. Cross-service projects may combine skills, while scope and delivery boundaries follow the corresponding WEPR service page.
+
+The 90th skill, [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md), supports training across services. Ask it to coach you through a topic one question at a time, review progress, or resume from a saved checkpoint.
 
 | WEPR service | Concrete service scope | Branch skills |
 | --- | --- | --- |
