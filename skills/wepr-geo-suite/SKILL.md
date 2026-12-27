@@ -18,6 +18,8 @@ Read [references/routing-and-delivery.md](references/routing-and-delivery.md) fo
 
 ## Route the work
 
+关键词实采：百度联想与相关搜索用 `wepr-baidu-keyword-research`，小红书下拉拓词用 `wepr-xiaohongshu-keyword-research`，抖音用 `wepr-douyin-keyword-research`。分平台保存截图与原始词；意图评分不是搜索量，也不是 AI 引用率。
+
 - Baseline and opportunity map: `$wepr-geo-panorama-audit`.
 - Natural-language query expansion and prompt library: `$wepr-geo-intent-miner`.
 - Douyin search-box suggestions as a separate cross-platform demand signal: `$wepr-douyin-keyword-research`. Do not treat suggestions as AI answers or search-volume data.

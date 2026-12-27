@@ -1,5 +1,9 @@
 # WEPR Growth Skills
 
+**本次更新**：百度、小红书与抖音支持分平台拓词和证据交付；`analyze-brand-strategy` 新增定位资料校验、离线图表报告和交付审查。文章改写和 GEOFlow 继续使用现有工作台。
+
+**Update:** Platform-specific keyword research across Baidu, Xiaohongshu and Douyin. Brand strategy now includes intake validation, offline positioning reports and delivery review.
+
 **使用入口**：GEO 项目用 `wepr-geo-suite`，演示交付用 `wepr-presentation-workbench`，页面设计用 `wepr-design-craft`，小红书标题用 `xiaohongshu-title`。业务诊断先用 `wepr-business-workbench`，按需调用 `dbs` 专项。中文改写用 `wepr-human-writing`，交付前审校用 `wepr-editorial-quality`。
 
 **Getting started:** Use `wepr-geo-suite` for GEO projects, `wepr-presentation-workbench` for decks, `wepr-design-craft` for UI, and `xiaohongshu-title` for title variants. Existing specialist commands remain supported. [Runtime checks / 运行环境与验收](docs/runtime.md).
@@ -88,14 +92,14 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 
 ### 技能与 WEPR 官网服务对应关系
 
-以下为 90 个分支技能的主要服务归属。跨服务项目可组合调用，但仓库简介按每项技能最直接承接的客户服务归类，服务范围与交付边界以对应官网页面为准。
+以下为 92 个分支技能的主要服务归属。跨服务项目可组合调用，但仓库简介按每项技能最直接承接的客户服务归类，服务范围与交付边界以对应官网页面为准。
 
 其中 [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md) 为跨服务培训工具，不单独对应对外服务。示例：“用 $wepr-socratic-tutor 陪我练习 GEO 客户答辩，每次只问一道题。”
 
 | WEPR 服务 | 官网具体服务内容 | 对应分支技能 |
 | --- | --- | --- |
 | [GEO 与 AI 搜索可见度](https://www.scwepr.com/services/geo-optimization.html) | 建立可被搜索、理解和引用的品牌知识体系，提升生成式答案中的准确性、可发现性与引用机会 | `operate-georank-workbench`、`wepr-chatgpt-crawler`、`wepr-deepseek-crawler`、`wepr-doubao-crawler`、`wepr-geo-comparison-builder`、`wepr-geo-content-refiner`、`wepr-geo-effect-monitor`、`wepr-geo-execution-roadmap`、`wepr-geo-explainer-builder`、`wepr-geo-intent-miner`、`wepr-geo-page-audit`、`wepr-geo-page-blueprint`、`wepr-geo-panorama-audit`、`wepr-geo-ranking-article-builder`、`wepr-geo-suite`、`wepr-geo-title-optimizer`、`wepr-geo-tracking`、`wepr-geoflow` |
-| [GEO 与 AI 搜索可见度](https://www.scwepr.com/services/geo-optimization.html) | 抖音下拉词作为跨平台用户需求线索，不视为 AI 答案或搜索量证据 | `wepr-douyin-keyword-research` |
+| [GEO 与 AI 搜索可见度](https://www.scwepr.com/services/geo-optimization.html) | 百度、小红书和抖音搜索建议作为跨平台用户需求线索，不视为 AI 答案或搜索量证据 | `wepr-baidu-keyword-research`, `wepr-xiaohongshu-keyword-research`, `wepr-douyin-keyword-research` |
 | [GEO 与 AI 搜索可见度](https://www.scwepr.com/services/geo-optimization.html) | 研究信源选择、内容吸收与终端差异，为客户提供引用证据分析和可验证实验 | `wepr-geo-citation-lab` |
 | [国际 SEO 与 Google 搜索](https://www.scwepr.com/services/international-seo.html) | 连接技术 SEO、国际关键词、内容集群和权威建设，形成可持续的海外自然搜索获客基础 | `plan-organic-growth`、`wepr-seo`、`wepr-link-authority-workbench` |
 | [海外 PR 与品牌权威](https://www.scwepr.com/services/overseas-pr.html) | 通过议题策略、媒体关系、专业内容和可信第三方提及积累品牌权威 | `diagnose-pr-crisis`、`draft-corporate-content-appeals`、`pr-strategy-workbench` |
@@ -159,6 +163,8 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 | `wepr-seo` | 完整 SEO 工作台 | 快速/深度页面审计、技术 SEO、关键词内容、国际化、电商、迁移、流量诊断、AI 搜索 | HTML 审计报告、覆盖台账、页面地图、优先级、实施验证与机器可读审计 |
 | `wepr-link-authority-workbench` | 链接与权威建设工作台 | 外链和品牌提及审计、竞品差距、目录筛选、可链接资产、数字公关与合规触达 | 证据基线、机会分层、资产计划、个性化触达、30/60/90 天路线图与监测 |
 | `operate-georank-workbench` | GEOrank工作台操作 | 登录、网站诊断、方案对话、拓词、用量检查和管理员操作 | 权限识别、写操作预检、API 执行回执、资源 ID、风险与回滚说明 |
+| `wepr-baidu-keyword-research` | 百度拓词 | 联想词与页尾相关搜索 | 截图索引、评分与 Excel |
+| `wepr-xiaohongshu-keyword-research` | 小红书拓词 | 下拉词与二级拓展 | 词根路径、证据与 Excel |
 | `wepr-douyin-keyword-research` | 抖音下拉词研究 | 已授权抖音网页的搜索框联想词采集、词根到二级词拓展和行业意图评估 | 逐词截图、来源路径、评分理由、Excel 词库与采集边界说明 |
 | `plan-xiaohongshu-growth` | 小红书搜索与内容增长 | 标题、关键词、图文笔记、周更计划、账号诊断 | 搜索意图、双标题、发布正文、内容日历、诊断与自然咨询路径 |
 | `xiaohongshu-suite` | 小红书工作流路由 | 不确定先改主页、选题、标题、正文、评论还是转化 | 阻塞环节、技能选择、处理顺序和输入交接 |
@@ -466,14 +472,14 @@ Every skill follows the same operating line: `objective → evidence → judgmen
 
 ### Skills mapped to WEPR services
 
-The table assigns 89 client-facing skills to their primary client-service line. Cross-service projects may combine skills, while scope and delivery boundaries follow the corresponding WEPR service page.
+The table assigns 91 client-facing skills to their primary client-service line. Cross-service projects may combine skills, while scope and delivery boundaries follow the corresponding WEPR service page.
 
-The 90th skill, [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md), supports training across services. Ask it to coach you through a topic one question at a time, review progress, or resume from a saved checkpoint.
+The 92nd skill, [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md), supports training across services. Ask it to coach you through a topic one question at a time, review progress, or resume from a saved checkpoint.
 
 | WEPR service | Concrete service scope | Branch skills |
 | --- | --- | --- |
 | [GEO and AI-search visibility](https://www.scwepr.com/services/geo-optimization.html) | Build searchable, understandable, citable brand knowledge and improve accuracy, discoverability, and citation opportunity in generated answers | `operate-georank-workbench`, `wepr-chatgpt-crawler`, `wepr-deepseek-crawler`, `wepr-doubao-crawler`, `wepr-geo-comparison-builder`, `wepr-geo-content-refiner`, `wepr-geo-effect-monitor`, `wepr-geo-execution-roadmap`, `wepr-geo-explainer-builder`, `wepr-geo-intent-miner`, `wepr-geo-page-audit`, `wepr-geo-page-blueprint`, `wepr-geo-panorama-audit`, `wepr-geo-ranking-article-builder`, `wepr-geo-suite`, `wepr-geo-title-optimizer`, `wepr-geo-tracking`, `wepr-geoflow` |
-| [GEO and AI-search visibility](https://www.scwepr.com/services/geo-optimization.html) | Douyin suggestions are cross-platform demand clues, not AI-answer or search-volume evidence | `wepr-douyin-keyword-research` |
+| [GEO and AI-search visibility](https://www.scwepr.com/services/geo-optimization.html) | Baidu, Xiaohongshu and Douyin suggestions are cross-platform demand clues, not AI-answer or search-volume evidence | `wepr-baidu-keyword-research`, `wepr-xiaohongshu-keyword-research`, `wepr-douyin-keyword-research` |
 | [GEO and AI-search visibility](https://www.scwepr.com/services/geo-optimization.html) | Study source selection, content absorption, and interface differences to design verifiable client experiments | `wepr-geo-citation-lab` |
 | [International SEO and Google Search](https://www.scwepr.com/services/international-seo.html) | Connect technical SEO, international keywords, content clusters, and authority building into a sustainable organic-acquisition base | `plan-organic-growth`, `wepr-seo`, `wepr-link-authority-workbench` |
 | [Global PR and brand authority](https://www.scwepr.com/services/overseas-pr.html) | Build verifiable brand authority through issue strategy, media relations, professional content, and credible third-party mentions | `diagnose-pr-crisis`, `draft-corporate-content-appeals`, `pr-strategy-workbench` |
@@ -512,6 +518,8 @@ The 90th skill, [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md), su
 | `wepr-seo` | Complete SEO workbench | Quick/full page audits, technical SEO, keyword/content systems, international, commerce, migrations, incidents, AI search | HTML audits, coverage ledger, page maps, priorities, implementation verification, machine-readable audits |
 | `wepr-link-authority-workbench` | Link and authority workbench | Link and mention audits, competitor gaps, directory qualification, linkable assets, digital PR, compliant outreach | Evidence baseline, opportunity tiers, asset plan, personalized outreach, roadmap, monitoring |
 | `operate-georank-workbench` | GEOrank operations | Login, diagnostics, solution chat, keyword expansion, usage, and authorized administration | Access detection, write preflight, API receipt, resource IDs, risk and rollback guidance |
+| `wepr-baidu-keyword-research` | Baidu | Suggestions and related searches | Evidence and scored workbook |
+| `wepr-xiaohongshu-keyword-research` | Xiaohongshu | Expand seed queries | Query paths and scored workbook |
 | `wepr-douyin-keyword-research` | Douyin suggestion research | Collect search-box suggestions from an authorized Douyin page, expand seed terms to two levels, and assess commercial intent | Screenshots, source paths, scoring reasons, Excel keyword set, and collection limits |
 | `plan-xiaohongshu-growth` | Xiaohongshu search and content | Titles, keywords, image-text posts, calendars, account diagnosis | Search intent, title options, publishing copy, calendar, diagnosis, consultation path |
 | `xiaohongshu-suite` | Xiaohongshu workflow routing | Unclear whether to start with profile, topics, titles, copy, comments, or conversion | Blocked stage, skill selection, processing order, and input handoff |

@@ -48,6 +48,8 @@ When the user requests multiple functions, diagnose the earliest blocked stage f
 
 ## Specialist routing
 
+需要真实下拉词、二级拓展或截图证据时调用 `wepr-xiaohongshu-keyword-research`；只有策划需求时区分假设与实采，不默认登录或采集。
+
 - Use `$xiaohongshu-profile` for profile, bio, positioning, and pinned posts.
 - Use `$xiaohongshu-topic-planner` for topic pools, series, and calendars.
 - Use `$xiaohongshu-title` when the user wants titles without a full body.
