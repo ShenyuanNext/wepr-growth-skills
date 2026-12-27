@@ -1,8 +1,12 @@
 # WEPR Growth Skills
 
-**本次更新**：百度、小红书与抖音支持分平台拓词和证据交付；`analyze-brand-strategy` 新增定位资料校验、离线图表报告和交付审查。文章改写和 GEOFlow 继续使用现有工作台。
+**扩展整合**：[66 项工作流](docs/extensions.md) 归入 18 个入口，新增报价、视频制作、工程开发、团队协作及技能维护。内部价格、个人素材、受限客户端不随仓库发布。
 
-**Update:** Platform-specific keyword research across Baidu, Xiaohongshu and Douyin. Brand strategy now includes intake validation, offline positioning reports and delivery review.
+**Extensions:** [66 workflows](docs/extensions.md) across 18 entry points. Internal rate cards, private assets and restricted clients are not distributed.
+
+**此前更新**：百度、小红书与抖音支持分平台拓词和证据交付；`analyze-brand-strategy` 新增定位资料校验、离线图表报告和交付审查。文章改写和 GEOFlow 继续使用现有工作台。
+
+**Previous update:** Platform-specific keyword research across Baidu, Xiaohongshu and Douyin. Brand strategy now includes intake validation, offline positioning reports and delivery review.
 
 **使用入口**：GEO 项目用 `wepr-geo-suite`，演示交付用 `wepr-presentation-workbench`，页面设计用 `wepr-design-craft`，小红书标题用 `xiaohongshu-title`。业务诊断先用 `wepr-business-workbench`，按需调用 `dbs` 专项。中文改写用 `wepr-human-writing`，交付前审校用 `wepr-editorial-quality`。
 
@@ -92,9 +96,9 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 
 ### 技能与 WEPR 官网服务对应关系
 
-以下为 92 个分支技能的主要服务归属。跨服务项目可组合调用，但仓库简介按每项技能最直接承接的客户服务归类，服务范围与交付边界以对应官网页面为准。
+以下为 97 个技能的主要服务归属。跨服务项目可组合调用，但仓库简介按每项技能最直接承接的客户服务归类，服务范围与交付边界以对应官网页面为准。
 
-其中 [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md) 为跨服务培训工具，不单独对应对外服务。示例：“用 $wepr-socratic-tutor 陪我练习 GEO 客户答辩，每次只问一道题。”
+报价、团队协作和技能维护为内部支持工具。其中 [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md) 为跨服务培训工具，不单独对应对外服务。示例：“用 $wepr-socratic-tutor 陪我练习 GEO 客户答辩，每次只问一道题。”
 
 | WEPR 服务 | 官网具体服务内容 | 对应分支技能 |
 | --- | --- | --- |
@@ -107,7 +111,7 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 | [小红书全案营销](https://www.scwepr.com/services/xiaohongshu-marketing.html) | 整合内容种草、笔记 SEO、聚光投流、搜索词优化、点点优化和 AI 榜单优化 | `plan-xiaohongshu-growth`、`xiaohongshu-suite`、`xiaohongshu-profile`、`xiaohongshu-topic-planner`、`xiaohongshu-title`、`xiaohongshu-comment-reply`、`xiaohongshu-conversion-path` |
 | [Wikipedia 与国内百科](https://www.scwepr.com/services/wikipedia-baike.html) | 从资格、来源和中立性评估出发，规划百科创建、更新与长期知识资产维护 | `wepr-geo-brand-graph`、`wepr-geo-knowledge-base-builder` |
 | [Google Ads 与 App 获客](https://www.scwepr.com/services/google-ads-app-growth.html) | 连接市场策略、广告账户、素材、归因和持续实验，获取可衡量的安装、激活、线索和销售 | `audit-digital-growth`、`plan-paid-media`、`wepr-advertising-workbench` |
-| [中国品牌出海增长](https://www.scwepr.com/services/china-brand-global-growth.html) | 将市场洞察、搜索、AI、媒体、社区、内容和广告组合成分阶段增长路线 | `wepr-client-discovery`、`wepr-business-workbench`、`wepr-growth-operations`、`analyze-brand-strategy`、`create-marketing-content`、`wepr-marketing`、`wepr-editorial-quality`、`wepr-human-writing`、`wepr-presentation-workbench`、`wepr-slides`、`plan-editorial-illustrations`、`wepr-limited-ink-visuals`、`wepr-design-craft`、`dbs` 及 33 项 `dbs-*` 专项技能 |
+| [中国品牌出海增长](https://www.scwepr.com/services/china-brand-global-growth.html) | 将市场洞察、搜索、AI、媒体、社区、内容和广告组合成分阶段增长路线 | `wepr-video-production`、`wepr-engineering`、`wepr-client-discovery`、`wepr-business-workbench`、`wepr-growth-operations`、`analyze-brand-strategy`、`create-marketing-content`、`wepr-marketing`、`wepr-editorial-quality`、`wepr-human-writing`、`wepr-presentation-workbench`、`wepr-slides`、`plan-editorial-illustrations`、`wepr-limited-ink-visuals`、`wepr-design-craft`、`dbs` 及 33 项 `dbs-*` 专项技能 |
 
 ### 技能治理与调用原则
 
@@ -163,6 +167,11 @@ GEO workflows now include article checks, revision comparisons, title handoffs a
 | `wepr-seo` | 完整 SEO 工作台 | 快速/深度页面审计、技术 SEO、关键词内容、国际化、电商、迁移、流量诊断、AI 搜索 | HTML 审计报告、覆盖台账、页面地图、优先级、实施验证与机器可读审计 |
 | `wepr-link-authority-workbench` | 链接与权威建设工作台 | 外链和品牌提及审计、竞品差距、目录筛选、可链接资产、数字公关与合规触达 | 证据基线、机会分层、资产计划、个性化触达、30/60/90 天路线图与监测 |
 | `operate-georank-workbench` | GEOrank工作台操作 | 登录、网站诊断、方案对话、拓词、用量检查和管理员操作 | 权限识别、写操作预检、API 执行回执、资源 ID、风险与回滚说明 |
+| `wepr-engineering` | 工程开发 | Laravel、AI SDK、队列调度与 Tailwind 界面开发和回归检查 | AI 接入、队列管理、后端审查、界面实现 |
+| `wepr-team-workbench` | 团队协作 | 任务分派、多角色协作、工作交接和授权资料同步 | 多角色协作、人工分派、团队资料、工作交接、界面操作 |
+| `wepr-skill-maintenance` | 技能维护 | 跨客户端技能安装、桥接审查和版本回退 | 多端安装、安全审查、版本维护 |
+| `wepr-video-production` | 视频制作 | 短视频大纲、脚本、口播、章节导航和信息叠层 | 叙事大纲、抖音脚本、口播润色、演讲训练、留存审查、标题与开场、章节导航、信息叠层 |
+| `wepr-pricing` | 项目报价 | 依据用户授权的当期价表进行项目估算、预算比较和客户报价审校 | 报价与交付 |
 | `wepr-baidu-keyword-research` | 百度拓词 | 联想词与页尾相关搜索 | 截图索引、评分与 Excel |
 | `wepr-xiaohongshu-keyword-research` | 小红书拓词 | 下拉词与二级拓展 | 词根路径、证据与 Excel |
 | `wepr-douyin-keyword-research` | 抖音下拉词研究 | 已授权抖音网页的搜索框联想词采集、词根到二级词拓展和行业意图评估 | 逐词截图、来源路径、评分理由、Excel 词库与采集边界说明 |
@@ -472,9 +481,9 @@ Every skill follows the same operating line: `objective → evidence → judgmen
 
 ### Skills mapped to WEPR services
 
-The table assigns 91 client-facing skills to their primary client-service line. Cross-service projects may combine skills, while scope and delivery boundaries follow the corresponding WEPR service page.
+The table assigns 93 client-facing skills to their primary client-service line. Cross-service projects may combine skills, while scope and delivery boundaries follow the corresponding WEPR service page.
 
-The 92nd skill, [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md), supports training across services. Ask it to coach you through a topic one question at a time, review progress, or resume from a saved checkpoint.
+Pricing, team operations and maintenance are internal support tools. The training skill, [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md), supports training across services. Ask it to coach you through a topic one question at a time, review progress, or resume from a saved checkpoint.
 
 | WEPR service | Concrete service scope | Branch skills |
 | --- | --- | --- |
@@ -487,7 +496,7 @@ The 92nd skill, [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md), su
 | [Xiaohongshu integrated marketing](https://www.scwepr.com/services/xiaohongshu-marketing.html) | Combine content seeding, post SEO, paid amplification, search-term optimization, in-app AI optimization, and AI-list visibility | `plan-xiaohongshu-growth`, `xiaohongshu-suite`, `xiaohongshu-profile`, `xiaohongshu-topic-planner`, `xiaohongshu-title`, `xiaohongshu-comment-reply`, `xiaohongshu-conversion-path` |
 | [Wikipedia and Chinese encyclopedias](https://www.scwepr.com/services/wikipedia-baike.html) | Assess eligibility, sources, and neutrality before creating, updating, and maintaining long-term knowledge assets | `wepr-geo-brand-graph`, `wepr-geo-knowledge-base-builder` |
 | [Google Ads and app acquisition](https://www.scwepr.com/services/google-ads-app-growth.html) | Connect market strategy, ad accounts, creative, attribution, and continuous experiments to measurable installs, activation, leads, and sales | `audit-digital-growth`, `plan-paid-media`, `wepr-advertising-workbench` |
-| [China-brand global growth](https://www.scwepr.com/services/china-brand-global-growth.html) | Combine market insight, search, AI, media, community, content, and advertising into a staged global-growth roadmap | `wepr-client-discovery`, `wepr-business-workbench`, `wepr-growth-operations`, `analyze-brand-strategy`, `create-marketing-content`, `wepr-marketing`, `wepr-editorial-quality`, `wepr-human-writing`, `wepr-presentation-workbench`, `wepr-slides`, `plan-editorial-illustrations`, `wepr-limited-ink-visuals`, `wepr-design-craft`, `dbs` and 33 `dbs-*` specialists |
+| [China-brand global growth](https://www.scwepr.com/services/china-brand-global-growth.html) | Combine market insight, search, AI, media, community, content, and advertising into a staged global-growth roadmap | `wepr-video-production`, `wepr-engineering`, `wepr-client-discovery`, `wepr-business-workbench`, `wepr-growth-operations`, `analyze-brand-strategy`, `create-marketing-content`, `wepr-marketing`, `wepr-editorial-quality`, `wepr-human-writing`, `wepr-presentation-workbench`, `wepr-slides`, `plan-editorial-illustrations`, `wepr-limited-ink-visuals`, `wepr-design-craft`, `dbs` and 33 `dbs-*` specialists |
 
 ### Skill governance and routing
 
@@ -518,6 +527,11 @@ The 92nd skill, [`wepr-socratic-tutor`](skills/wepr-socratic-tutor/SKILL.md), su
 | `wepr-seo` | Complete SEO workbench | Quick/full page audits, technical SEO, keyword/content systems, international, commerce, migrations, incidents, AI search | HTML audits, coverage ledger, page maps, priorities, implementation verification, machine-readable audits |
 | `wepr-link-authority-workbench` | Link and authority workbench | Link and mention audits, competitor gaps, directory qualification, linkable assets, digital PR, compliant outreach | Evidence baseline, opportunity tiers, asset plan, personalized outreach, roadmap, monitoring |
 | `operate-georank-workbench` | GEOrank operations | Login, diagnostics, solution chat, keyword expansion, usage, and authorized administration | Access detection, write preflight, API receipt, resource IDs, risk and rollback guidance |
+| `wepr-engineering` | Engineering | Laravel and Tailwind | Review and regression plan |
+| `wepr-team-workbench` | Team operations | Assignment and handover | Task register |
+| `wepr-skill-maintenance` | Maintenance | Install and inspect | Change plan |
+| `wepr-video-production` | Video | Scripts and chapters | WebVTT and shot list |
+| `wepr-pricing` | Pricing | Estimate and reconcile | Budget variance |
 | `wepr-baidu-keyword-research` | Baidu | Suggestions and related searches | Evidence and scored workbook |
 | `wepr-xiaohongshu-keyword-research` | Xiaohongshu | Expand seed queries | Query paths and scored workbook |
 | `wepr-douyin-keyword-research` | Douyin suggestion research | Collect search-box suggestions from an authorized Douyin page, expand seed terms to two levels, and assess commercial intent | Screenshots, source paths, scoring reasons, Excel keyword set, and collection limits |

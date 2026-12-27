@@ -3,6 +3,8 @@ name: launch-content-account
 description: 规划、诊断和优化微信公众号、抖音、视频号、X/Twitter 和小红书的合规起号与冷启动。适用于账号定位、内容支柱、主页优化、选题库、视频实验、早期账号诊断，以及建立 30/60/90 天发布和复盘体系。
 ---
 
+涉及视频号、抖音、公众号、X、小红书时，按需阅读 [专项操作](references/extension-workflows.md)。
+
 # Launch Content Account
 
 Treat launch as a learning system that produces a clear audience promise, comparable content samples, owned knowledge assets, and qualified business signals. Do not optimize for follower count alone.

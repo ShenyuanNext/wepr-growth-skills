@@ -3,6 +3,8 @@ name: wepr-design-craft
 description: 网页与产品界面设计、实现及视觉审查。用于中文品牌官网、营销落地页、SaaS 工作台、数据看板、专题长文和知识卡片的布局、配色、中文排版与移动端适配。支持 HTML/CSS、React、Vue、Svelte 和 Tailwind。非独立插画生成。
 ---
 
+涉及原型与视觉交付、图像交接、设计复用时，按需阅读 [专项操作](references/extension-workflows.md)。
+
 # WEPR Design Craft
 
 ## 中文项目执行约定（优先于下方示例）

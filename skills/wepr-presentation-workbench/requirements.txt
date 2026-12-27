@@ -1,0 +1,7 @@
+pandas
+openpyxl
+tabulate
+markdown2
+python-pptx
+Pillow
+weasyprint

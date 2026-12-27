@@ -3,6 +3,8 @@ name: plan-editorial-illustrations
 description: 将中文或英文文章转化为连贯的编辑插画体系，包括配图规划、镜头清单、生成提示词和视觉质检方案。适用于文章配图、小红书配图、公众号插画、视觉叙事、固定角色体系，以及检查构图、文字准确性、信息层级和风格一致性。
 ---
 
+涉及公众号配图、笔记图组、连续插图时，按需阅读 [专项操作](references/extension-workflows.md)。
+
 # Plan Editorial Illustrations
 
 Translate ideas into visual actions. Do not decorate every paragraph.

@@ -3,6 +3,8 @@ name: operate-georank-workbench
 description: 通过 HTTP API 安全操作自部署的 GEOrank 系统。适用于登录与账户检查、网站诊断、读取诊断报告、方案对话、关键词拓展、用量查询，以及经明确授权的管理员配置和内容管理。若没有可访问的 GEOrank 实例，不用于一般 GEO 咨询或策略规划。
 ---
 
+涉及平台工作台时，按需阅读 [专项操作](references/extension-workflows.md)。
+
 # Operate GEOrank Workbench
 
 Operate a running GEOrank instance with explicit access checks, dry runs, secret redaction, and execution receipts.

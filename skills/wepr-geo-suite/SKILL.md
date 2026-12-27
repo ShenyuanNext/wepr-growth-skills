@@ -3,6 +3,8 @@ name: wepr-geo-suite
 description: 作为 WEPR GEO 项目的统一入口，负责组合调研、AI 搜索意图挖掘、全景诊断、知识资产、页面与内容生产、平台采样、效果监测、归因、实施路线图、GEOFlow 操作和客户交付。适用于跨多个工作模块、平台、季度或交付物的项目，也适用于暂时无法判断应调用哪个专项技能的情况。
 ---
 
+涉及综合审计、审计优先级、品牌提及、段落诊断、竞品对照、内容修订、抓取检查、站点摘要、平台适配、方案、机会筛查、审计报告、报告导出、结构化数据、技术检查时，按需阅读 [专项操作](references/extension-workflows.md)。
+
 # WEPR GEO Suite
 
 Turn a GEO objective into an evidence-led delivery chain. Route focused requests directly; orchestrate only the skills required for a multi-stage project.
